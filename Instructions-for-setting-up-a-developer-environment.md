@@ -7,4 +7,4 @@ Here is instructions how to do that:<br>
 5. Run (button Execute) files in next order: Create -> procs -> Insert;<br>
 6. Go to folder BankManager and open file App.config using Visual Studio 2015;<br>
 7. In block connectionStrings change the value of connectionString(set name of your Server);<br>
-8. Run BankManager.sln(Passwords and logins you can read in insert.sql file);
+8. Run BankManager.sln. Press button Start(Passwords and logins you can read in insert.sql file);
