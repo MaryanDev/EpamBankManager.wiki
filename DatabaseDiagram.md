@@ -1,0 +1,1 @@
+![BankManager Diagram](https://github.com/MaryanDev/EpamBankManager/blob/master/BankManager/Database/DatabaseDiagram.png)
