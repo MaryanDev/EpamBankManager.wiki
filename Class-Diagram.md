@@ -1,0 +1,2 @@
+![](https://github.com/MaryanDev/EpamBankManager/blob/master/BankManager/Entities/Entities.png)<br>
+![](https://github.com/MaryanDev/EpamBankManager/blob/master/BankManager/Repositories/Repositories.png)
